@@ -1,0 +1,8 @@
+# private: your Gemini key
+gemini_key.txt
+
+# made by the app while it runs
+picked.json
+voices/
+__pycache__/
+*.lnk
